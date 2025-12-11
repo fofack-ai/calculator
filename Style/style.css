@@ -1,0 +1,224 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Karla", sans-serif !important;
+}
+
+:root{
+    --Lime: hsl(61, 70%, 52%);
+    --Red: hsl(4, 69%, 50%);
+
+    --primary-color:hsl(169,82%,27%);
+    --green-light:hsl(148,38%,91%);
+    --Slate-100 : hsl(0, 0%, 100%);
+    --Slate-300 : hsl(0, 0%, 100%);
+    --Slate-500: hsl(200, 26%, 54%);
+    --Slate-700: hsl(200, 24%, 40%);
+    --Slate-900: hsl(202, 55%, 16%);
+}
+
+body{
+    display: flex;
+    background-color:black;
+    margin: auto;
+    justify-content: center;
+}
+
+.error {
+    color: hsl(4, 69%, 50%);
+    font-size: 12px;
+    margin-top: 5px;
+    display: none;
+}
+
+input:invalid,
+input[style*="red"] {
+    border: 2px solid hsl(4, 69%, 50%) !important;
+}
+
+.error1{
+    background-color: red;
+    display: none; /* caché par défaut */
+}
+
+.calculator{
+    display: flex;
+    width: 700px;
+    height: 400px;
+    background-color: var(--Slate-300);
+    border-radius: 10px;
+}
+.interface1{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 50%;
+    height: 100%;
+    border-radius: 10px;
+    background-color: var(--Slate-300);
+    padding: 20px;
+}
+
+.interface2{
+    width: 50%;
+    height: 100%;
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 10px;
+    border-top-right-radius: 10px;
+    background-color: var(--Slate-900);
+    padding:5%;
+    align-items: center;  
+}
+.text-result{
+    color: wheat;
+}
+
+/* img{
+    width: 100px;
+} */
+.ln1{
+    display: flex;
+    justify-content: space-between;
+}
+.titre{
+    color: gray;
+}
+
+.euro{
+    width: 10%;
+    background-color: var(--Slate-500);
+    text-align: center;
+    border-bottom-right-radius: 0px;
+    border-top-right-radius: 0px;
+    border-right: var(--Lime);
+}
+.valeur_euro{
+    border-bottom-left-radius: 0px;
+    border-top-left-radius: 0px;
+    border-left: var(--Slate);
+}
+.clear{
+    text-decoration: underline;
+    font-size: 14px;
+}
+.Mortgage_montant{
+    display: flex;
+    
+}
+
+.ln3{
+    display: flex;
+    gap: 5px;
+}
+
+
+.ln4{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.space{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.Mortgage{
+    display: flex;
+}
+.input-Mortage{
+    border-bottom-right-radius: 0px;
+    border-top-right-radius: 0px;
+    border-right: var(--Slate-500);
+}
+.Mortgage_year{
+    width: 50%;
+    background-color: var(--Slate-500);
+    text-align: center;
+    border-bottom-left-radius: 0px;
+    border-top-left-radius: 0px;
+    border-right: var(--Slate-500);
+}
+
+
+.radio{
+    display: flex;
+    border-radius: 3px;
+    height: 30px;
+    border: 1px solid var(--Slate-500);
+    align-items: center;
+    gap: 15px;
+    padding-left: 10px;
+}
+
+input{
+    width: 100%;
+    height: 30px;
+    border: 1px solid var(--Slate-500);
+    border-radius: 3px;
+}
+.none{
+    width:min-content;
+}
+button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: hsl(61, 70%, 52%);
+    border: none;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 25px;
+    padding: 10px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: hsl(61, 70%, 45%);
+    transform: scale(1.03);
+}
+
+.interface3 {
+  width: 50%;
+  background-color: var(--Slate-900);
+  color: white;
+  padding: 5%;
+  border-bottom-left-radius: 50px;
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 15px;
+}
+
+.result-box {
+  background-color: var(--Slate-700);
+  padding: 20px;
+  border-radius: 10px;
+  border-top: 3px solid var(--Lime);
+}
+
+.result-box h1 {
+  color: var(--Lime);
+  font-size: 2rem;
+}
+
+.result-box h2 {
+  color: white;
+}
+
+.interface3 hr {
+  border: none;
+  height: 1px;
+  background-color: var(--Slate-500);
+  margin: 10px 0;
+}
+
+
+@media (max-width :400px) {
+
+
+}

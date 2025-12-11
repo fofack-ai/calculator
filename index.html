@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./Style/style.css">
+</head>
+<body>
+   <div class="calculator">
+  <!-- Interface gauche : le formulaire -->
+  <div class="interface1">
+
+    <div class="ln1">
+      <span class="titre">Mortgage Calculator</span>
+      <span class="clear titre" id="clearAll">Clear All</span>
+    </div>
+
+    <div class="ln2 space">
+      <span class="titre">Mortgage Amount</span>
+      <div class="Mortgage_montant">
+        <input class="euro" id="span_euro" type="text" value="£" readonly>
+        <input class="valeur_euro" id="montant" type="number">
+      </div>
+      <span id="euro-error" class="error">This field is required</span>
+    </div>
+
+    <div class="ln3">
+      <div class="space">
+        <span class="titre">Mortgage Term</span>
+        <div class="Mortgage">
+          <input class="input-Mortage" id="year" type="number">
+          <input class="Mortgage_year" id="span_year" type="text" value="years" readonly>
+        </div>
+      </div>
+
+      <div class="space">
+        <span class="titre">Interest Rate</span>
+        <div class="Mortgage">
+          <input class="input-Mortage" id="pourcent" type="number">
+          <input class="Mortgage_year" id="span_pourcent" type="text" value="%" readonly>
+        </div>
+      </div>
+    </div>
+    <span id="year_pourcent_error" class="error">This field is required</span>
+
+    <div class="ln4">
+      <span class="titre">Mortgage Type</span>
+      <div class="radio">
+        <input class="none" type="radio" name="query" value="repayment">
+        <span>Repayment</span>
+      </div>
+      <div class="radio">
+        <input class="none" type="radio" name="query" value="interest">
+        <span>Interest Only</span>
+      </div>
+    </div>
+    <span id="radio-error" class="error">This field is required</span>
+
+    <button class="btn_calculer" id="calculer">
+      <img src="./images/icon-calculator.svg" alt="calculator">
+      Calculate Repayments
+    </button>
+  </div>
+
+
+  <div class="interface2" id="interface-vide">
+    <img src="./images/illustration-empty.svg" alt="illustration"><br>
+    <h3 class="text-result">Results shown here</h3>
+    <p>Complete the form and click "calculate repayments" to see what your monthly repayments would be.</p>
+  </div>
+
+
+  <div class="interface3" id="interface-result" style="display: none;">
+    <h3>Your results</h3>
+    <p>Your results are shown below based on the information you provided.</p>
+    <div class="result-box">
+      <p>Your monthly repayments</p>
+      <h1 id="monthly-payment">£0.00</h1>
+      <hr>
+      <p>Total you'll repay over the term</p>
+      <h2 id="total-repay">£0.00</h2>
+    </div>
+  </div>
+</div>
+
+</body>
+<script src="./Style/script.js"></script>
+</html>
